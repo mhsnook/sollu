@@ -3,11 +3,13 @@
 		"composite": true,
 		"target": "ES2022",
 		"lib": ["ES2023"],
-		"module": "ESNext",
+		/*"module": "ESNext",*/
 		"skipLibCheck": true,
 
 		/* Bundler mode */
-		"moduleResolution": "bundler",
+		"module": "es2022",
+		"moduleResolution": "Node",
+		/*"moduleResolution": "bundler",*/
 		"allowImportingTsExtensions": true,
 		"esModuleInterop": true,
 		"isolatedModules": true,

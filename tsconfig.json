@@ -3,5 +3,11 @@
 	"references": [
 		{ "path": "./tsconfig.app.json", "composite": true },
 		{ "path": "./tsconfig.node.json", "composite": true }
-	]
+	],
+	"compilerOptions": {
+		"baseUrl": ".", // Or the root of your source files
+		"paths": {
+			"@/*": ["./src/*"] // Example: @/components maps to ./src/components
+		}
+	}
 }
